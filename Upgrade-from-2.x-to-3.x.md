@@ -10,7 +10,7 @@ If you upgrade ``ext:md_news_author`` from version 2.x or below, please follow t
 ## Database update
 1. Please backup your database
 2. Goto install tool, run the Database analyzer and update database if needed
-3. Goto ``Extensions`` and find ``md_news_author``. Behind the extkey you will see a button called ``Execute the update script``. Push this button.
+3. Goto the ``extension manager``, find the extension ``md_news_author`` and run the update script. (Behind the extkey you will see a button called ``Execute the update script``. Push this button.)
 
 ## Update the templates
 Since there is now the possibility to have more than one author attached to a news entry, you have to iterate through the author entries in the templates of ``ext:news``:
